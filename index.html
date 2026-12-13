@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LegalLens | Law, made understandable</title>
+  <meta name="description" content="LegalLens makes legal information clear, actionable, and accessible." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav wrap">
+    <a class="brand" href="#top" aria-label="LegalLens home"><span>LL</span> LegalLens</a>
+    <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#features">Features</a><a href="#rights">Know your rights</a></nav>
+    <div class="nav-actions" id="navActions"><button class="text-btn" data-auth="signin">Log in</button><button class="button small" data-auth="signup">Get started <b>→</b></button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> India-first legal intelligence</div>
+        <h1>Clarity when<br />the law feels <em>complex.</em></h1>
+        <p>LegalLens turns dense legal language into understandable guidance, helping you take the next right step with confidence.</p>
+        <div class="hero-actions"><button class="button" data-auth="signup">Ask LegalLens <b>→</b></button><a class="play-link" href="#how"><span>▶</span> See how it works</a></div>
+        <div class="trust"><div class="avatars"><span>R</span><span>N</span><span>S</span><span>A</span></div><p><strong>Trusted by 10,000+ people</strong><br />navigating real legal questions.</p></div>
+      </div>
+      <div class="hero-visual" aria-label="A sample LegalLens legal guidance result">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="case-card">
+          <div class="card-top"><span class="dot-logo">LL</span><span>YOUR LEGAL BRIEF</span><button>•••</button></div>
+          <div class="brief-label">WORKPLACE & EMPLOYMENT</div>
+          <h3>What are my rights<br />if I am not paid?</h3>
+          <div class="answer"><span>✓</span><p><b>Here’s what the law says.</b><br />Your employer must pay wages within the prescribed time under the Payment of Wages Act.</p></div>
+          <div class="progress"><span></span></div><small>Clear answer · 2 min read</small>
+        </div>
+        <div class="float-card fc-one"><span>✦</span><b>Plain-language answers</b></div>
+        <div class="float-card fc-two"><span>✓</span><b>Private & secure</b></div>
+      </div>
+    </section>
+
+    <section class="logo-row"><div class="wrap"><span>BUILT FOR EVERYDAY INDIA</span><b>LEGAL AID</b><b>INFORMED</b><b>NYAY<span>+</span></b><b class="serif">JanVaani</b><b>civic<span>mind</span></b></div></section>
+
+    <section class="statement wrap" id="how"><div class="section-tag">01 — OUR BELIEF</div><h2>You shouldn't need a<br /><em>law degree</em> to understand<br />your rights.</h2><p>We believe access to legal information is a right, not a privilege. LegalLens is designed to make the first step less intimidating, more human, and entirely yours.</p><a class="underlink" href="#features">Explore our approach <b>→</b></a></section>
+
+    <section class="features" id="features"><div class="wrap"><div class="section-tag light">02 — WHAT WE DO</div><div class="feature-heading"><h2>Your legal co-pilot,<br /><em>always within reach.</em></h2><p>From everyday questions to important decisions, get structured guidance without the jargon.</p></div><div class="feature-grid">
+      <article><div class="feature-icon">⌁</div><h3>Ask in your own words</h3><p>Describe what happened naturally. We understand the context, not just keywords.</p><span>01</span></article>
+      <article><div class="feature-icon">◎</div><h3>Understand your options</h3><p>Get a clear view of relevant rights, possible next steps, and what to expect.</p><span>02</span></article>
+      <article><div class="feature-icon">↗</div><h3>Move forward confidently</h3><p>Save your brief, prepare questions, and connect with the support you need.</p><span>03</span></article>
+    </div></div></section>
+
+    <section class="rights wrap" id="rights"><div><div class="section-tag">03 — MADE FOR REAL LIFE</div><h2>Small questions.<br /><em>Meaningful answers.</em></h2><p>Whether it’s your job, your home, your family, or your digital life — start with a question and leave with more clarity.</p><button class="button" data-auth="signup">Start your question <b>→</b></button></div><div class="topics"><a href="#">Work & employment <span>→</span></a><a href="#">Family & relationships <span>→</span></a><a href="#">Consumer rights <span>→</span></a><a href="#">Property & housing <span>→</span></a><a href="#">Cyber safety <span>→</span></a></div></section>
+
+    <section class="cta"><div class="cta-glow"></div><div class="wrap"><div class="eyebrow"><i></i> YOUR RIGHTS, IN FOCUS</div><h2>Less uncertainty.<br />More <em>agency.</em></h2><p>Take the first step toward understanding what matters to you.</p><button class="button cream" data-auth="signup">Create a free account <b>→</b></button><small>No credit card · Your data stays private</small></div></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><span>LL</span> LegalLens</a><p>Clear legal information for everyday decisions.</p><div><a href="#">Privacy</a><a href="#">Terms</a><a href="mailto:hello@legallens.in">Contact</a></div><small>© 2026 LegalLens. Built with care in India.</small></footer>
+
+  <section class="profile-page" id="profilePage" aria-hidden="true"><div class="profile-shell"><button class="profile-back" id="closeProfile">← Back to LegalLens</button><div id="profileContent"></div></div></section>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal" aria-label="Close">×</button><div class="modal-logo"><span>LL</span> LegalLens</div><div id="authContent"></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>

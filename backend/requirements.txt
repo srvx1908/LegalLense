@@ -1,0 +1,20 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+sqlalchemy==2.0.36
+psycopg[binary]==3.2.3
+pydantic[email]==2.10.3
+pydantic-settings==2.7.0
+PyJWT==2.10.1
+pwdlib[argon2]==0.2.1
+python-multipart==0.0.19
+PyMuPDF==1.24.14
+python-docx==1.1.2
+# 1.5.9 provides a Windows/Python 3.12 wheel and avoids compiling chroma-hnswlib.
+chromadb==1.5.9
+sentence-transformers==3.3.1
+# Compatible with ChromaDB 1.5.9 and Sentence Transformers.
+transformers==4.46.3
+langchain==0.3.13
+scikit-learn==1.9.1
+joblib==1.6.0
+httpx==0.28.1
